@@ -160,4 +160,4 @@ This pipeline is intentionally minimal to be a clear foundation for extension:
 
 **Garry Singh** — Principal AI & Data Engineer · MSc Oxford
 
-[Portfolio](https://garrysingh.dev) · [LinkedIn](https://linkedin.com/in/singhgarry) · [Book a Consultation](https://calendly.com/garry-singh2902)
+[Portfolio](https://codebygarrysingh.github.io/codebygarrysingh/)
